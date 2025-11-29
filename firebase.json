@@ -1,0 +1,41 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "pieczatki-dev",
+          "appId": "1:1076270167256:android:cb126f67170b4e29e993ad",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "pieczatki-dev",
+          "configurations": {
+            "android": "1:1076270167256:android:cb126f67170b4e29e993ad",
+            "ios": "1:1076270167256:ios:1f87de0493bef3d89e993d",
+            "macos": "1:1076270167256:ios:1f87de0493bef3d89e993d",
+            "web": "1:1076270167256:web:05ebeb6b93a4a5fa3e993d"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "database": "(default)",
+    "location": "eur3",
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  },
+  "functions": {
+    "source": "functions"
+  },
+  "hosting": {
+    "public": "public",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}

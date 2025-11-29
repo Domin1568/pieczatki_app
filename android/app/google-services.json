@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1076270167256",
+    "project_id": "pieczatki-dev",
+    "storage_bucket": "pieczatki-dev.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1076270167256:android:cb126f67170b4e29e993ad",
+        "android_client_info": {
+          "package_name": "com.example.pieczatki_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCGzs_W5JSCzx66j5utRuVW9pu7bmW0jy4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
